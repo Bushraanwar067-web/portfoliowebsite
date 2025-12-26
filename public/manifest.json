@@ -1,0 +1,23 @@
+{
+  "name": "MyWindsurf Portfolio",
+  "short_name": "MyWindsurf",
+  "description": "MyWindsurf Portfolio — web development services, projects, and articles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#8b5cf6",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/vite.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
